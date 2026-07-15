@@ -1,0 +1,32 @@
+.DS_Store
+**/.DS_Store
+*.log
+*.class
+*.pyc
+*.swp
+.atom/
+.buildlog/
+.history
+.svn/
+
+# Flutter-specific files
+**/build/
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/ios/Flutter/.last_build_id
+
+# IDEs and editors
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
+.vscode/
+
+# Symbolication and obfuscation
+**/app.*.symbols
+**/app.*.map.json
